@@ -1,0 +1,13 @@
+{
+  "name": "lymira-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LYMIRA — Find Your More. Static website for Lymira FZ LLC (lymiracollective.com).",
+  "scripts": {
+    "build": "node src/build.js",
+    "dev": "node src/build.js --watch",
+    "serve": "node src/serve.js",
+    "start": "node src/build.js && node src/serve.js"
+  },
+  "engines": { "node": ">=18" }
+}
