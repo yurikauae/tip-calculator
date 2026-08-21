@@ -1,0 +1,10 @@
+# Netlify deployment for lymiracollective.com
+[build]
+  base    = "lymira"
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
